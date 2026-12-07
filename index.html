@@ -57,7 +57,7 @@
   .more p, .more li { color: var(--sub); }
   .more ul { padding-left: 1.2em; margin: 0; }
   .shop { border-top: 3px solid var(--accent); padding-top: 4px; }
-  .shop a { color: var(--accent); font-weight: 600; }
+  .shop a, .more a { color: var(--accent); font-weight: 600; }
   footer { text-align: center; color: var(--sub); font-size: 12px; padding: 0 20px 32px; }
 </style>
 </head>
@@ -127,7 +127,12 @@
   </div>
 </div>
 
-<footer>gyomukit</footer>
+<div class="more" style="display:block;padding-top:0">
+  <h2>ほかのツール</h2>
+  <p><a href="https://gyomukit.github.io/schedule/">配信予定表メーカー</a> 1週間の予定から、X に載せる画像と投稿文を作ります。</p>
+</div>
+
+<footer><a href="https://gyomukit.github.io/" style="color:inherit">gyomukit</a></footer>
 
 <script src="setlist.js"></script>
 <script>
